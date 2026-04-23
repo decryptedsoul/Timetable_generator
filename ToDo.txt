@@ -1,0 +1,8 @@
+remove duplication
+Create constraints:
+1) 2 classes of same section must not be in same timeslot and day
+2) No 2 classes of same teacher at a time
+3) 1 room no 2 classes at a time
+4) One off day for each batch
+
+

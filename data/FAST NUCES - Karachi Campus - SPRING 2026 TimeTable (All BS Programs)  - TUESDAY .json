@@ -1,0 +1,1512 @@
+[
+    {
+        "class": "BCS-8C",
+        "course": "SS2034-Arab Lang.",
+        "Instructor": "Abdullah Siddqui"
+    },
+    {
+        "class": "BCS-8C",
+        "course": "AI4009-GenAI",
+        "Instructor": "Omer Qureshi"
+    },
+    {
+        "class": "BCS-8A",
+        "course": "AI4009-GenAI",
+        "Instructor": "Omer Qureshi"
+    },
+    {
+        "class": "BAI-8A",
+        "course": "CS3002-IS",
+        "Instructor": "Muhammad Usman"
+    },
+    {
+        "class": "BAI-8B",
+        "course": "CS3002-IS",
+        "Instructor": "Muhammad Usman"
+    },
+    {
+        "class": "BAI-8C",
+        "course": "CS3002-IS",
+        "Instructor": "Muhammad Usman"
+    },
+    {
+        "class": "BCS-8C",
+        "course": "MG4522-IBF",
+        "Instructor": "Immad Uddin"
+    },
+    {
+        "class": "BCS-8B",
+        "course": "CS4059-FCV",
+        "Instructor": "Dr. Kamran Ali"
+    },
+    {
+        "class": "BCS-8A",
+        "course": "CS4054-Bioinfo",
+        "Instructor": "Dr. Nasiruddin"
+    },
+    {
+        "class": "BAI-8C",
+        "course": "CS4001-PPIT",
+        "Instructor": "Saeeda Kanwal"
+    },
+    {
+        "class": "BAI-8B",
+        "course": "CS4001-PPIT",
+        "Instructor": "Bilal Ahsan"
+    },
+    {
+        "class": "BCS-8C",
+        "course": "MG3035-IB",
+        "Instructor": "Musera Bhutto"
+    },
+    {
+        "class": "BSE-8A",
+        "course": "SE4008-PMD",
+        "Instructor": "Ali Fatmi"
+    },
+    {
+        "class": "BCS-8A",
+        "course": "CS4045-DLP",
+        "Instructor": "Syed Faisal Ali"
+    },
+    {
+        "class": "BSE-8B",
+        "course": "SE 4001-SRE",
+        "Instructor": "Maqsood Khatoon"
+    },
+    {
+        "class": "BSR-8A",
+        "course": "CS4095-ECR",
+        "Instructor": "Haris Mohsin"
+    },
+    {
+        "class": "BSE-8A",
+        "course": "MG4011-Entrepr",
+        "Instructor": "Zehra Mukhtiar"
+    },
+    {
+        "class": "BAI-8A",
+        "course": "CS3001-CN",
+        "Instructor": "Dr. Aqsa Aslam"
+    },
+    {
+        "class": "BCS-8A",
+        "course": "MT1006-DE",
+        "Instructor": "Jamil Usmani"
+    },
+    {
+        "class": "BCS-8B",
+        "course": "CS3006-PDC",
+        "Instructor": "Muhammad Kashif"
+    },
+    {
+        "class": "BSR-8B",
+        "course": "CS4095-ECR",
+        "Instructor": "Asim Mehmood"
+    },
+    {
+        "class": "BCS-2A",
+        "course": "EE1005-DLD",
+        "Instructor": "Dr. Rabia Tabassum"
+    },
+    {
+        "class": "BSBA-4A",
+        "course": "PST",
+        "Instructor": "Abdullah Siddiqui"
+    },
+    {
+        "class": "BSR-8A",
+        "course": "CS4090-MLR",
+        "Instructor": "Sudais"
+    },
+    {
+        "class": "BSR-8B",
+        "course": "CS4090-MLR",
+        "Instructor": "Sudais"
+    },
+    {
+        "class": "BCS-6C",
+        "course": "AI2002-AI",
+        "Instructor": "Javeria Farooq"
+    },
+    {
+        "class": "BSE-4A",
+        "course": "SE 2002-SDA",
+        "Instructor": "Rubab Manzar"
+    },
+    {
+        "class": "BCS-8A",
+        "course": "CS3006-PDC",
+        "Instructor": "Muhammad Kashif"
+    },
+    {
+        "class": "BCS-6B",
+        "course": "CS4068-NPS",
+        "Instructor": "Shoaib Raza"
+    },
+    {
+        "class": "BCY-8B",
+        "course": "MG1001-FOM",
+        "Instructor": "Musera Bhutto"
+    },
+    {
+        "class": "BCS-8A",
+        "course": "CS4053-RS",
+        "Instructor": "Dr. Farrukh Shahid"
+    },
+    {
+        "class": "BCS-8A",
+        "course": "MG4007-MHR",
+        "Instructor": "Asma Gul"
+    },
+    {
+        "class": "BCY-4A",
+        "course": "CS3001-CN",
+        "Instructor": "Shoaib Raza"
+    },
+    {
+        "class": "BAI-6A",
+        "course": "CS4045-DLP",
+        "Instructor": "Dr. Kamran Ali"
+    },
+    {
+        "class": "BAI-6A",
+        "course": "CS3001-CN",
+        "Instructor": "Shoaib Raza"
+    },
+    {
+        "class": "BSE-8A",
+        "course": "SE 4001-SRE",
+        "Instructor": "Maqsood Khatoon"
+    },
+    {
+        "class": "BCS-6F",
+        "course": "AI2002-AI",
+        "Instructor": "Usama Antuley"
+    },
+    {
+        "class": "BSE-2A",
+        "course": "CS1004-OOP",
+        "Instructor": "Basit Jasani"
+    },
+    {
+        "class": "BCS-2K",
+        "course": "CS1004-OOP",
+        "Instructor": "Sumaiya Zahid"
+    },
+    {
+        "class": "BCS-6B",
+        "course": "CS2012-TBW",
+        "Instructor": "Madiha Rehman"
+    },
+    {
+        "class": "BCS-6C",
+        "course": "CS3009-SE",
+        "Instructor": "Hajra Ahmed"
+    },
+    {
+        "class": "BCS-8B",
+        "course": "CS4059-FCV",
+        "Instructor": "Bilal Ahsan"
+    },
+    {
+        "class": "BCS-6B",
+        "course": "CS4031-CC",
+        "Instructor": "Zulfiqar Rafique"
+    },
+    {
+        "class": "BSFT-2B",
+        "course": "FOM",
+        "Instructor": "Asiya Zaheer"
+    },
+    {
+        "class": "BCS-4A",
+        "course": "CS2005-DBS",
+        "Instructor": "Basit Jasani"
+    },
+    {
+        "class": "",
+        "course": "Reserve for Ali Naseer shah 21 April MID Review",
+        "Instructor": ""
+    },
+    {
+        "class": "BCS-6J",
+        "course": "CS4031-CC",
+        "Instructor": "Zulfiqar Rafique"
+    },
+    {
+        "class": "BCS-6B  (F,G,H,J)",
+        "course": "CS4048-Data Sci.",
+        "Instructor": "Dr. Rabia Tabassum"
+    },
+    {
+        "class": "BSE-6A",
+        "course": "CS3001-CN",
+        "Instructor": "Hira Tunio"
+    },
+    {
+        "class": "BCS-8C",
+        "course": "MG4011-Entrepr",
+        "Instructor": "Dr. Mohsin Ali"
+    },
+    {
+        "class": "BCS-4J",
+        "course": "CS2006-OS",
+        "Instructor": "Ubaidullah"
+    },
+    {
+        "class": "BCS-6J",
+        "course": "AI2002-AI",
+        "Instructor": "Usama Antuley"
+    },
+    {
+        "class": "BCS-6D",
+        "course": "CS2012-TBW",
+        "Instructor": "Mariam Aftab"
+    },
+    {
+        "class": "BSE-4B",
+        "course": "SE 2002-SDA",
+        "Instructor": "Rubab Manzar"
+    },
+    {
+        "class": "BCS-6D",
+        "course": "CS3014-AHCI",
+        "Instructor": "Kashan Hussain"
+    },
+    {
+        "class": "BCY-6B",
+        "course": "CY3005-NS",
+        "Instructor": "Dr. Sufian Hameed"
+    },
+    {
+        "class": "BSE-4B",
+        "course": "CS2005-DBS",
+        "Instructor": "Dr. Anam Qureshi"
+    },
+    {
+        "class": "BCS-4J",
+        "course": "MT2005-Prob",
+        "Instructor": "Dr. Khusro Mian"
+    },
+    {
+        "class": "BCS-6E",
+        "course": "CS2012-TBW",
+        "Instructor": "Nazia Imam"
+    },
+    {
+        "class": "BCS-2D",
+        "course": "CS1004-OOP",
+        "Instructor": "Syed Ahmed Khan"
+    },
+    {
+        "class": "BAI-8A",
+        "course": "CS4001-PPIT",
+        "Instructor": "Bilal Ahsan"
+    },
+    {
+        "class": "BCS-6J",
+        "course": "CS3014-AHCI",
+        "Instructor": "Asif Fazwani (VF)"
+    },
+    {
+        "class": "BCS-6B",
+        "course": "CS3014-AHCI",
+        "Instructor": "Kashan Hussain"
+    },
+    {
+        "class": "BCS-6C",
+        "course": "CS4031-CC",
+        "Instructor": "Shahar Bano"
+    },
+    {
+        "class": "BCS-6C",
+        "course": "CS2012-TBW",
+        "Instructor": "Madiha Rehman"
+    },
+    {
+        "class": "BAI-4A",
+        "course": "CS2005-DBS",
+        "Instructor": "Mehak Mazhar"
+    },
+    {
+        "class": "BSE-6B",
+        "course": "SE3003-WE",
+        "Instructor": "Ali Fatmi"
+    },
+    {
+        "class": "BCS-4K",
+        "course": "CS2006-OS",
+        "Instructor": "Anaum Hamid"
+    },
+    {
+        "class": "BCS-6H",
+        "course": "CS2012-TBW",
+        "Instructor": "Nazia Imam"
+    },
+    {
+        "class": "BCS-6H",
+        "course": "CS3014-AHCI",
+        "Instructor": "Asif Fazwani (VF)"
+    },
+    {
+        "class": "BCS-6G",
+        "course": "AI2002-AI",
+        "Instructor": "Javeria Farooq"
+    },
+    {
+        "class": "BCS-6G",
+        "course": "CS3014-AHCI",
+        "Instructor": "Jibran Rasheed Khan"
+    },
+    {
+        "class": "BCS-6A",
+        "course": "CS2012-TBW",
+        "Instructor": "Nazia Imam"
+    },
+    {
+        "class": "BCS-6A",
+        "course": "CS4031-CC",
+        "Instructor": "Shahar Bano"
+    },
+    {
+        "class": "BCS-6G",
+        "course": "CS3009-SE",
+        "Instructor": "Sobia Iftikhar"
+    },
+    {
+        "class": "BCS-6A",
+        "course": "CS3009-SE",
+        "Instructor": "Sobia Iftikhar"
+    },
+    {
+        "class": "BCS-4G",
+        "course": "AI2002-AI",
+        "Instructor": "Anaum Hamid"
+    },
+    {
+        "class": "BCS-6A",
+        "course": "CS3014-AHCI",
+        "Instructor": "Ghulam Murtaza"
+    },
+    {
+        "class": "BCS-2G",
+        "course": "EE1005-DLD",
+        "Instructor": "Dr. Muhammad Adeel (VF)"
+    },
+    {
+        "class": "BCY-6A",
+        "course": "CY4001-SSD",
+        "Instructor": "Ali Naseer Shah"
+    },
+    {
+        "class": "BCS-6H",
+        "course": "AI2002-AI",
+        "Instructor": "Dr. Fahad Sherwani"
+    },
+    {
+        "class": "BCS-6F",
+        "course": "CS3014-AHCI",
+        "Instructor": "Kashan Hussain"
+    },
+    {
+        "class": "BCS-6F",
+        "course": "CS3009-SE",
+        "Instructor": "Engr. Abdul Rahman"
+    },
+    {
+        "class": "BSE-6A",
+        "course": "AI2002-AI",
+        "Instructor": "Alina Arshad"
+    },
+    {
+        "class": "BSE-2B",
+        "course": "EE1005-DLD",
+        "Instructor": "Hira Tunio"
+    },
+    {
+        "class": "BSE-2B",
+        "course": "MT1008-MVC",
+        "Instructor": "Jamil Usmani"
+    },
+    {
+        "class": "BSFT-4B",
+        "course": "PST",
+        "Instructor": "Dr. Shahnawaz Khan"
+    },
+    {
+        "class": "BCS-6E",
+        "course": "AI2002-AI",
+        "Instructor": "Alina Arshad"
+    },
+    {
+        "class": "BSBA-6A",
+        "course": "DSB",
+        "Instructor": "Muhammad Khalid"
+    },
+    {
+        "class": "BSE-2A",
+        "course": "MT1008-MVC",
+        "Instructor": "Jamil Usmani"
+    },
+    {
+        "class": "BSFT-4C",
+        "course": "IDB",
+        "Instructor": "Sindhu"
+    },
+    {
+        "class": "BSBA-4A",
+        "course": "BMII",
+        "Instructor": "Aneesa Nawaz"
+    },
+    {
+        "class": "BSFT-2B",
+        "course": "PB",
+        "Instructor": "Madiha Aslam"
+    },
+    {
+        "class": "BSBA-4A",
+        "course": "ESSB",
+        "Instructor": "Dr. Nazia Nazeer"
+    },
+    {
+        "class": "BSFT-4B",
+        "course": "ESSB",
+        "Instructor": "Dr. Nazia Nazeer"
+    },
+    {
+        "class": "BSFT-4B",
+        "course": "IDB",
+        "Instructor": "Magdalene Gloria"
+    },
+    {
+        "class": "BSFT-4C",
+        "course": "ESSB",
+        "Instructor": "Dr. Nazia Nazeer"
+    },
+    {
+        "class": "BSBA-8A",
+        "course": "BS",
+        "Instructor": "Michael Simon"
+    },
+    {
+        "class": "BSE-2A",
+        "course": "EE1005-DLD",
+        "Instructor": "Hira Tunio"
+    },
+    {
+        "class": "BSBA-4A",
+        "course": "BF",
+        "Instructor": "Jahangir Tanveer"
+    },
+    {
+        "class": "BSFT-4C",
+        "course": "DAB-II",
+        "Instructor": "Zehra Mukhtiar"
+    },
+    {
+        "class": "BSFT-4A",
+        "course": "BF",
+        "Instructor": "Jahangir Tanveer"
+    },
+    {
+        "class": "BSFT-4A",
+        "course": "DAB-II",
+        "Instructor": "Zehra Mukhtiar"
+    },
+    {
+        "class": "BSBA-6A",
+        "course": "MBR",
+        "Instructor": "Dr. Mushtaq Ahmed"
+    },
+    {
+        "class": "BSBA-6A",
+        "course": "MADM",
+        "Instructor": "Umer Farooq"
+    },
+    {
+        "class": "BSFT-6A",
+        "course": "WB",
+        "Instructor": "Sindhu"
+    },
+    {
+        "class": "BSBA-6A",
+        "course": "MLBA",
+        "Instructor": "Madiha Aslam"
+    },
+    {
+        "class": "BSEE-2A                                           Ms. Khusboo",
+        "course": "SS1015-PST",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-2A                                           Engr. Muhammad Ahsan Khan",
+        "course": "EE1001-LCA",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-2B                                                                                                                      Engr. Muhammad Ahsan Khan",
+        "course": "EE1001-LCA",
+        "Instructor": ""
+    },
+    {
+        "class": "BSFT-2B",
+        "course": "FA",
+        "Instructor": "Jahangir Tanveer"
+    },
+    {
+        "class": "BSCE-2A                                                                             Engr. Muhammad Ahsan Khan",
+        "course": "EE1001-LCA",
+        "Instructor": ""
+    },
+    {
+        "class": "BSCE-2B + BSEE-2C                                                                                                       Engr. Muhammad Ahsan Khan",
+        "course": "EE1001-LCA",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-2A                                                                             Dr. Burhan Khan",
+        "course": "CS1011-Prog. for Engrs.",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-6AB                                                                 Dr. Juniad Rabbani",
+        "course": "EE3004-FCS",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-6AB                                                                 Engr. Haris Mohsin",
+        "course": "EE3006-EBD",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-6AB                                           Engr. Asim Mehmood",
+        "course": "CS1004-OOP",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-6AB                                                                              Dr. Burhan Khan",
+        "course": "MG3008-EE",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-2B                                                                             Dr. Wajiha Raheeq",
+        "course": "SS2043-CCE",
+        "Instructor": ""
+    },
+    {
+        "class": "BCS-4F",
+        "course": "CS2006-OS",
+        "Instructor": "Rabia Ahmed Ansari"
+    },
+    {
+        "class": "BSCE-2B                                         Dr. Shahzad",
+        "course": "SS1021-UoQ",
+        "Instructor": ""
+    },
+    {
+        "class": "BSBA-8A",
+        "course": "PA",
+        "Instructor": "Dr. Mushtaq Ahmed"
+    },
+    {
+        "class": "BSCE-2AB                                         Dr. Wajiha Raheeq",
+        "course": "Ethics",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-4B                                          Engr. Sadaf Ayesha",
+        "course": "EE1005-DLD",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-2C + BSCE-2B                                           Ms. Khusboo",
+        "course": "SS1015-PST",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-4A                                          Dr. Hina Gohar",
+        "course": "EE1005-DLD",
+        "Instructor": ""
+    },
+    {
+        "class": "BSCE-2A                                         Dr. Shahzad",
+        "course": "SS1021-UoQ",
+        "Instructor": ""
+    },
+    {
+        "class": "BSCE-2A                                         Ms. Khusboo",
+        "course": "SS1015-PST",
+        "Instructor": ""
+    },
+    {
+        "class": "BCS-4E",
+        "course": "CS2005-DBS",
+        "Instructor": "Zainab Asif"
+    },
+    {
+        "class": "BCS-4B",
+        "course": "MT2005-Prob",
+        "Instructor": "Dr. Khusro Mian"
+    },
+    {
+        "class": "BCS-4G",
+        "course": "CS2005-DBS",
+        "Instructor": "Zainab Asif"
+    },
+    {
+        "class": "BCS-4C",
+        "course": "CS2006-OS",
+        "Instructor": "Rabia Ahmed Ansari"
+    },
+    {
+        "class": "BCS-4C",
+        "course": "AI2002-AI",
+        "Instructor": "Dr. Shakil"
+    },
+    {
+        "class": "BCS-4C",
+        "course": "CS2005-DBS",
+        "Instructor": "Hajra Ahmed"
+    },
+    {
+        "class": "BCS-4C",
+        "course": "CS3004-SDA",
+        "Instructor": "Syed Ahmed Khan"
+    },
+    {
+        "class": "BCS-4G",
+        "course": "CS2006-OS",
+        "Instructor": "Syed Faisal Ali"
+    },
+    {
+        "class": "BSFT-4C",
+        "course": "CT",
+        "Instructor": "Faiza Iqbal"
+    },
+    {
+        "class": "BCS-4H",
+        "course": "MT2005-Prob",
+        "Instructor": "Nadeem Arif Khan"
+    },
+    {
+        "class": "BCS-4D",
+        "course": "MT2005-Prob",
+        "Instructor": "Nadeem Arif Khan"
+    },
+    {
+        "class": "BCS-4D",
+        "course": "AI2002-AI",
+        "Instructor": "Abeeha Sattar"
+    },
+    {
+        "class": "BCS-4D",
+        "course": "SS1015-PST",
+        "Instructor": "Afshan Hakim (VF)"
+    },
+    {
+        "class": "BCS-4H",
+        "course": "CS3004-SDA",
+        "Instructor": "Jibran Rasheed Khan"
+    },
+    {
+        "class": "BSE-4A",
+        "course": "SS1015-PST",
+        "Instructor": "Fatheia Khan (VF)"
+    },
+    {
+        "class": "BSE-4B",
+        "course": "SS1015-PST",
+        "Instructor": "Fatheia Khan (VF)"
+    },
+    {
+        "class": "BSE-4A",
+        "course": "CS2005-DBS",
+        "Instructor": "Dr. Anam Qureshi"
+    },
+    {
+        "class": "BSE-4A",
+        "course": "CS2006-OS",
+        "Instructor": "Syed Faisal Ali"
+    },
+    {
+        "class": "BCS-6B",
+        "course": "AI2002-AI",
+        "Instructor": "Usama Antuley"
+    },
+    {
+        "class": "BCS-4J",
+        "course": "CS2005-DBS",
+        "Instructor": "Shoaib Rauf"
+    },
+    {
+        "class": "BCS-2J",
+        "course": "EE1005-DLD",
+        "Instructor": "Javed Qureshi"
+    },
+    {
+        "class": "BCS-4F",
+        "course": "CS2005-DBS",
+        "Instructor": "Shoaib Rauf"
+    },
+    {
+        "class": "BCS-6B",
+        "course": "CS3009-SE",
+        "Instructor": "Engr. Abdul Rahman"
+    },
+    {
+        "class": "BCS-4B",
+        "course": "CS3004-SDA",
+        "Instructor": "Mahrukh Khan"
+    },
+    {
+        "class": "BCS-4A",
+        "course": "CS2006-OS",
+        "Instructor": "Dr. Ghufran Ahmed"
+    },
+    {
+        "class": "BCS-4E",
+        "course": "CS2006-OS",
+        "Instructor": "Minhal Raza"
+    },
+    {
+        "class": "BCS-4K",
+        "course": "AI2002-AI",
+        "Instructor": "Farooq Zaidi"
+    },
+    {
+        "class": "BCY-4A",
+        "course": "CS2009-DAA",
+        "Instructor": "Sandesh Kumar"
+    },
+    {
+        "class": "BCS-4J",
+        "course": "AI2002-AI",
+        "Instructor": "Dr. Shakil"
+    },
+    {
+        "class": "BCS-4J",
+        "course": "CS3004-SDA",
+        "Instructor": "Jibran Rasheed Khan"
+    },
+    {
+        "class": "BAI-4A",
+        "course": "CS2004-FSE",
+        "Instructor": "Sania Urooj"
+    },
+    {
+        "class": "BCS-6F",
+        "course": "CS4031-CC",
+        "Instructor": "Zulfiqar Rafique"
+    },
+    {
+        "class": "BCS-4H",
+        "course": "CS2006-OS",
+        "Instructor": "Zulfiqar Rafique"
+    },
+    {
+        "class": "BCS-4E",
+        "course": "MT2005-Prob",
+        "Instructor": "Syed Ashad"
+    },
+    {
+        "class": "BSE-4A",
+        "course": "MT2005-Prob",
+        "Instructor": "Uzma Saleh"
+    },
+    {
+        "class": "BAI-4A",
+        "course": "CS2006-OS",
+        "Instructor": "Saeeda Kanwal"
+    },
+    {
+        "class": "BDS-4A",
+        "course": "CS2006-OS",
+        "Instructor": "Saeeda Kanwal"
+    },
+    {
+        "class": "BCS-4A",
+        "course": "AI2002-AI",
+        "Instructor": "Dr. Shakil"
+    },
+    {
+        "class": "BCS-4F",
+        "course": "CS3004-SDA",
+        "Instructor": "Syed Ahmed Khan"
+    },
+    {
+        "class": "BSEE-8A                                           Engr. Zakir Hussain",
+        "course": "NSB",
+        "Instructor": ""
+    },
+    {
+        "class": "BAI-4A",
+        "course": "AI2002-AI",
+        "Instructor": "Farooq Zaidi"
+    },
+    {
+        "class": "BCS-4D",
+        "course": "CS2006-OS",
+        "Instructor": "Dr. Ghufran Ahmed"
+    },
+    {
+        "class": "BCY-4A",
+        "course": "MT2005-Prob",
+        "Instructor": "Syed Ashad"
+    },
+    {
+        "class": "BDS-4A",
+        "course": "CS2005-DBS",
+        "Instructor": "Sameer Faisal"
+    },
+    {
+        "class": "BSE-4B",
+        "course": "CS2006-OS",
+        "Instructor": "Ubaidullah"
+    },
+    {
+        "class": "BDS-4A",
+        "course": "SS2034 - Arabic Lang.",
+        "Instructor": "Abdullah Siddiqui"
+    },
+    {
+        "class": "BDS-4B",
+        "course": "CS2004-FSE",
+        "Instructor": "Mahrukh Khan"
+    },
+    {
+        "class": "BSE-4B",
+        "course": "MT2005-Prob",
+        "Instructor": "Uzma Saleh"
+    },
+    {
+        "class": "BCS-2H",
+        "course": "CS1004-OOP",
+        "Instructor": "Ubaidullah"
+    },
+    {
+        "class": "BCS-2D",
+        "course": "EE1005-DLD",
+        "Instructor": "Muhammad Rahim"
+    },
+    {
+        "class": "BCS-2K",
+        "course": "EE1005-DLD",
+        "Instructor": "Muhammad Rahim"
+    },
+    {
+        "class": "BCY-4A",
+        "course": "SS2012-TBW",
+        "Instructor": "Javeria Ali Wadho"
+    },
+    {
+        "class": "BDS-4A",
+        "course": "SS2003 - Psychology",
+        "Instructor": "Faiza Iqbal"
+    },
+    {
+        "class": "BSEE-2B                                                                 Engr. Aamir Ali",
+        "course": "MT1006-DE",
+        "Instructor": ""
+    },
+    {
+        "class": "BCS-4K",
+        "course": "CS3004-SDA",
+        "Instructor": "Ahmed Qaiser (VF)"
+    },
+    {
+        "class": "BCS-2B",
+        "course": "CS1004-OOP",
+        "Instructor": "Ghulam Qadir"
+    },
+    {
+        "class": "BAI-4A",
+        "course": "MT2005-Prob",
+        "Instructor": "Alishba Tariq"
+    },
+    {
+        "class": "BAI-6A",
+        "course": "AI3003-ANN",
+        "Instructor": "Saif ur Rehman"
+    },
+    {
+        "class": "BAI-6A",
+        "course": "CS3006-PDC",
+        "Instructor": "Farooq Zaidi"
+    },
+    {
+        "class": "BCS-2F",
+        "course": "EE1005-DLD",
+        "Instructor": "Muhammad Rahim"
+    },
+    {
+        "class": "BCY-4A",
+        "course": "CS2004-FSE",
+        "Instructor": "Sania Urooj"
+    },
+    {
+        "class": "BDS-2A",
+        "course": "CS1004-OOP",
+        "Instructor": "Saif ur Rehman"
+    },
+    {
+        "class": "BCS-2F",
+        "course": "CS1004-OOP",
+        "Instructor": "Sumaiya Zahid"
+    },
+    {
+        "class": "BCS-4B",
+        "course": "DS",
+        "Instructor": "Shafique Rehman"
+    },
+    {
+        "class": "BSFT-4B",
+        "course": "CT",
+        "Instructor": "Faiza Iqbal"
+    },
+    {
+        "class": "BCS-4B",
+        "course": "CS2006-OS",
+        "Instructor": "Minhal Raza"
+    },
+    {
+        "class": "BSFT-6A",
+        "course": "BRDM",
+        "Instructor": "Asiya Zaheer"
+    },
+    {
+        "class": "BCY-8A",
+        "course": "SS1002-IST",
+        "Instructor": "Dr. Hassan Saeed"
+    },
+    {
+        "class": "BCS-2G",
+        "course": "SS1014-EW",
+        "Instructor": "Sharmeen Ismail"
+    },
+    {
+        "class": "BCS-2G",
+        "course": "SS1019-UOS",
+        "Instructor": "Farhan Ali Memon"
+    },
+    {
+        "class": "BCS-2B",
+        "course": "SS1014-EW",
+        "Instructor": "Atifa Batool"
+    },
+    {
+        "class": "BDS-4A",
+        "course": "CS2004-FSE",
+        "Instructor": "Mahrukh Khan"
+    },
+    {
+        "class": "BCS-2A",
+        "course": "CS1004-OOP",
+        "Instructor": "Aashir Mahboob"
+    },
+    {
+        "class": "BCS-2A",
+        "course": "SS1014-EW",
+        "Instructor": "Atifa Batool"
+    },
+    {
+        "class": "BCS-2C",
+        "course": "SS1014-EW",
+        "Instructor": "Atifa Batool"
+    },
+    {
+        "class": "BCS-2A",
+        "course": "MT1008-MVC",
+        "Instructor": "Dr. Fahad Riaz"
+    },
+    {
+        "class": "BCS-2F",
+        "course": "MT1008-MVC",
+        "Instructor": "Dr. Shahid Ashraf"
+    },
+    {
+        "class": "BCS-4B",
+        "course": "SS1015-PST",
+        "Instructor": "Afshan Hakim (VF)"
+    },
+    {
+        "class": "BCS-4E",
+        "course": "SS1015-PST",
+        "Instructor": "Afshan Hakim (VF)"
+    },
+    {
+        "class": "BCS-2H",
+        "course": "SS1014-EW",
+        "Instructor": "Wajiha Akber Durrani"
+    },
+    {
+        "class": "BCS-2H",
+        "course": "EE1005-DLD",
+        "Instructor": "Javed Qureshi"
+    },
+    {
+        "class": "BCS-2J",
+        "course": "SS1014-EW",
+        "Instructor": "Wajiha Akber Durrani"
+    },
+    {
+        "class": "BCS-2B",
+        "course": "SS1015-PST",
+        "Instructor": "Muhammad Adeel"
+    },
+    {
+        "class": "BCS-2B",
+        "course": "MT1008-MVC",
+        "Instructor": "Dr. Shahid Ashraf"
+    },
+    {
+        "class": "BCS-2C",
+        "course": "EE1005-DLD",
+        "Instructor": "Sana Naz"
+    },
+    {
+        "class": "BCY-2B",
+        "course": "SS1015-PST",
+        "Instructor": "Wajiha Najam (VF)"
+    },
+    {
+        "class": "BCS-2K",
+        "course": "SS1014-EW",
+        "Instructor": "Wajiha Akber Durrani"
+    },
+    {
+        "class": "BCY-2B",
+        "course": "MT1008-MVC",
+        "Instructor": "Dr. Shahid Ashraf"
+    },
+    {
+        "class": "BCS-4F",
+        "course": "MT2005-Prob",
+        "Instructor": "Alishba Tariq"
+    },
+    {
+        "class": "BCS-2C",
+        "course": "MT1008-MVC",
+        "Instructor": "Dr. Fahad Riaz"
+    },
+    {
+        "class": "BCS-2C",
+        "course": "CS1004-OOP",
+        "Instructor": "Ubaidullah"
+    },
+    {
+        "class": "BCS-2E",
+        "course": "EE1005-DLD",
+        "Instructor": "Sana Naz"
+    },
+    {
+        "class": "BCS-2D",
+        "course": "SS2043-CCE",
+        "Instructor": "Kauser Malik"
+    },
+    {
+        "class": "BSFT-6A",
+        "course": "BL",
+        "Instructor": "Umer Farooq"
+    },
+    {
+        "class": "BCS-2F",
+        "course": "SS1014-EW",
+        "Instructor": "Sharmeen Ismail"
+    },
+    {
+        "class": "BDS-4B",
+        "course": "CS2005-DBS",
+        "Instructor": "Sameer Faisal"
+    },
+    {
+        "class": "BCS-2D",
+        "course": "MT1008-MVC",
+        "Instructor": "Dr. Fahad Riaz"
+    },
+    {
+        "class": "BCS-2D",
+        "course": "SS1015-PST",
+        "Instructor": "Mr. Muhammad Adeel"
+    },
+    {
+        "class": "BCS-2E",
+        "course": "SS1019-UOS",
+        "Instructor": "Farhan Ali Memon"
+    },
+    {
+        "class": "BSE-2B",
+        "course": "CS1004-OOP",
+        "Instructor": "Abeeha Sattar"
+    },
+    {
+        "class": "BSE-2B",
+        "course": "SS1015-PST",
+        "Instructor": "Wajiha Najam (VF)"
+    },
+    {
+        "class": "BCS-2J",
+        "course": "CS1004-OOP",
+        "Instructor": "Sobia Iftikhar"
+    },
+    {
+        "class": "BCS-2D",
+        "course": "SS1014-EW",
+        "Instructor": "Sharmeen Ismail"
+    },
+    {
+        "class": "BCS-2E",
+        "course": "SS1014-EW",
+        "Instructor": "Sharmeen Ismail"
+    },
+    {
+        "class": "BCS-2E",
+        "course": "CS1004-OOP",
+        "Instructor": "Aashir Mahboob"
+    },
+    {
+        "class": "BCY-2A",
+        "course": "CS1004-OOP",
+        "Instructor": "Abeer Gauher"
+    },
+    {
+        "class": "BCY-2A",
+        "course": "MT1008-MVC",
+        "Instructor": "Aneesa Nawaz"
+    },
+    {
+        "class": "BSE-2A",
+        "course": "SS1015-PST",
+        "Instructor": "Wajiha Najam (VF)"
+    },
+    {
+        "class": "BCS-2H",
+        "course": "SS1015-PST",
+        "Instructor": "Dr. Shahnawaz Khan"
+    },
+    {
+        "class": "BCS-2H",
+        "course": "MT1008-MVC",
+        "Instructor": "Urooj"
+    },
+    {
+        "class": "BCS-2B",
+        "course": "EE1005-DLD",
+        "Instructor": "Dr. Nouman Durrani"
+    },
+    {
+        "class": "BAI-2A",
+        "course": "MT1008-MVC",
+        "Instructor": "Moheez Ur Rahim"
+    },
+    {
+        "class": "BAI-2A",
+        "course": "SS1015-PST",
+        "Instructor": "Jahan Ara (VF)"
+    },
+    {
+        "class": "BAI-2A",
+        "course": "EE1005-DLD",
+        "Instructor": "Miqdad Khan"
+    },
+    {
+        "class": "BCY-2A",
+        "course": "SS1015-PST",
+        "Instructor": "Muhammad Adeel"
+    },
+    {
+        "class": "BCY-2A",
+        "course": "SS1014-EW",
+        "Instructor": "Reema Brohi"
+    },
+    {
+        "class": "BAI-2B",
+        "course": "CS1004-OOP",
+        "Instructor": "Saif ur Rehman"
+    },
+    {
+        "class": "BAI-2B",
+        "course": "SS2043-CCE",
+        "Instructor": "Aqsa Fayyaz"
+    },
+    {
+        "class": "BAI-2B",
+        "course": "SS1014-EW",
+        "Instructor": "Qurat ul Ain"
+    },
+    {
+        "class": "BAI-2C",
+        "course": "SS1015-PST",
+        "Instructor": "Jahan Ara (VF)"
+    },
+    {
+        "class": "BAI-2C",
+        "course": "MT1008-MVC",
+        "Instructor": "Moheez Ur Rahim"
+    },
+    {
+        "class": "BAI-2C",
+        "course": "SS1014-EW",
+        "Instructor": "Qurat ul Ain"
+    },
+    {
+        "class": "BCY-2B",
+        "course": "CS1004-OOP",
+        "Instructor": "Abeer Gauher"
+    },
+    {
+        "class": "BCY-2B",
+        "course": "EE1005-DLD",
+        "Instructor": "Abuzar Zafar"
+    },
+    {
+        "class": "BAI-2C",
+        "course": "CS1004-OOP",
+        "Instructor": "Talha Shahid"
+    },
+    {
+        "class": "BAI-8A",
+        "course": "MG4011-Entrepr",
+        "Instructor": "Asiya Zaheer"
+    },
+    {
+        "class": "BDS-2A",
+        "course": "MT1008-MVC",
+        "Instructor": "Moheez Ur Rahim"
+    },
+    {
+        "class": "BDS-2A",
+        "course": "SS1014-EW",
+        "Instructor": "Reema Brohi"
+    },
+    {
+        "class": "BDS-2A",
+        "course": "EE1005-DLD",
+        "Instructor": "Dr. Nouman Durrani"
+    },
+    {
+        "class": "BAI-2A",
+        "course": "CS1004-OOP",
+        "Instructor": "Talha Shahid"
+    },
+    {
+        "class": "BCS-2C",
+        "course": "SS1014-EW Lab",
+        "Instructor": "Madiha Rehman"
+    },
+    {
+        "class": "BCS-2F",
+        "course": "SS1014-EW Lab",
+        "Instructor": "Mariam Aftab"
+    },
+    {
+        "class": "BCS-2K",
+        "course": "SS1014-EW Lab",
+        "Instructor": "Tahira Abdul Hakeem"
+    },
+    {
+        "class": "BCS-6B",
+        "course": "CS4045-DLP",
+        "Instructor": "Dr. Jawwad Shamsi"
+    },
+    {
+        "class": "BCS-2A",
+        "course": "SS1014-EW Lab",
+        "Instructor": "Faiza Mumtaz"
+    },
+    {
+        "class": "BCS-2G",
+        "course": "SS1014-EW Lab",
+        "Instructor": "Javeriya Ahmed Hussain"
+    },
+    {
+        "class": "BCS-2J",
+        "course": "SS1014-EW Lab",
+        "Instructor": "Maimoona"
+    },
+    {
+        "class": "BCY-6B",
+        "course": "CY4046-EHTT",
+        "Instructor": "Abuzar Zafar"
+    },
+    {
+        "class": "BCY-6A",
+        "course": "AL2002-AI Lab",
+        "Instructor": "Mehak Mazhar"
+    },
+    {
+        "class": "BCS-4B",
+        "course": "CL2006-OS Lab",
+        "Instructor": "Khadeejah Ashraf"
+    },
+    {
+        "class": "BDS-4B",
+        "course": "CL2005-DBS Lab",
+        "Instructor": "Jahanzaib"
+    },
+    {
+        "class": "BCS-4K",
+        "course": "CL2005-DBS Lab",
+        "Instructor": "Ramsha Iqbal"
+    },
+    {
+        "class": "BCS-6D",
+        "course": "AL2002-AI Lab",
+        "Instructor": "Sadaf Zehra"
+    },
+    {
+        "class": "BCS-4C",
+        "course": "CL2005-DBS Lab",
+        "Instructor": "Hijab Shikandar (VF)"
+    },
+    {
+        "class": "BCS-4D",
+        "course": "AL2002-AI Lab",
+        "Instructor": "Atif"
+    },
+    {
+        "class": "BCS-4A",
+        "course": "CL2006-OS Lab",
+        "Instructor": "Fatima Gado"
+    },
+    {
+        "class": "BCY-2A",
+        "course": "CL1004-OOP Lab",
+        "Instructor": "Amna Aslam"
+    },
+    {
+        "class": "BSE-2A",
+        "course": "CL1004-OOP Lab",
+        "Instructor": "Kinza Mushtaq"
+    },
+    {
+        "class": "BCY-8A",
+        "course": "CY2002-DF",
+        "Instructor": "Waseem Rauf"
+    },
+    {
+        "class": "BCS-6H",
+        "course": "AL2002-AI Lab",
+        "Instructor": "Qasim Keeryo"
+    },
+    {
+        "class": "BCS-2E",
+        "course": "EL1005-DLD Lab",
+        "Instructor": "Sheeraz Iqbal"
+    },
+    {
+        "class": "BSE-2B",
+        "course": "EL1005-DLD Lab",
+        "Instructor": "Muhammad Nadeem"
+    },
+    {
+        "class": "BCS-4G",
+        "course": "CL2005-DBS Lab",
+        "Instructor": "Saira Ayub"
+    },
+    {
+        "class": "BSCE-2B+BSEE-4A                                                Dr. Shahbaz Siddiqui",
+        "course": "CS1002-PF",
+        "Instructor": ""
+    },
+    {
+        "class": "BSCE-2A                                              Dr. Shahbaz Siddiqui",
+        "course": "CS1002-PF",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-8A                                                                                                                                                                                      Dr. Ahsan Nadeem",
+        "course": "CL2011-FDB Lab",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-4C                                                                                                                                                                                      Engr. Zakir Hussain",
+        "course": "EL2008-SS Lab",
+        "Instructor": ""
+    },
+    {
+        "class": "BCS-4H",
+        "course": "AL2002-AI Lab",
+        "Instructor": "Riaz Ahmed"
+    },
+    {
+        "class": "BSEE-4A                                                                                                                                                                                      Dr. Haider Mehdi",
+        "course": "EL2008-SS Lab",
+        "Instructor": ""
+    },
+    {
+        "class": "BSFT-4A",
+        "course": "DAB-II Lab",
+        "Instructor": "Nighat  Jahan"
+    },
+    {
+        "class": "BAI-2B",
+        "course": "CL1004-OOP Lab",
+        "Instructor": "Muhammad Khalid"
+    },
+    {
+        "class": "BCY-6B",
+        "course": "YL3005-NS",
+        "Instructor": "Ali Naseer Shah"
+    },
+    {
+        "class": "BCS-6E",
+        "course": "AL2002-AI Lab",
+        "Instructor": "Ghulam Murtaza"
+    },
+    {
+        "class": "BDS-4A",
+        "course": "CL2006-OS Lab",
+        "Instructor": "Shafique Rehman"
+    },
+    {
+        "class": "BCS-4E",
+        "course": "CL2005-DBS Lab",
+        "Instructor": "Abdullah Shaikh"
+    },
+    {
+        "class": "BSBA-6A",
+        "course": "MBR-Lab",
+        "Instructor": "Nighat Jahan"
+    },
+    {
+        "class": "BCY-8A",
+        "course": "YL2002-DF Lab",
+        "Instructor": "Saqib Shah"
+    },
+    {
+        "class": "BDS-2A",
+        "course": "EL1005-DLD Lab",
+        "Instructor": "Ishtiaq Ahmed"
+    },
+    {
+        "class": "BCY-2B",
+        "course": "EL1005-DLD Lab",
+        "Instructor": "Saqib Shah"
+    },
+    {
+        "class": "BSEE-2B                                                                                                                                                                                                    Engr. Sadaf Ayesha",
+        "course": "EL1001-LCA Lab",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-2A                                                                                                                                                                                                    Engr. Zohaib",
+        "course": "EL1006-EWS Lab",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-4A                                                                                                                                                                                                    Engr. Aqib Noor",
+        "course": "EL2015-EMS Lab",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-4C                                                                                                                                                                                                    Engr. Aamir Ali",
+        "course": "EL2010-EMS Lab",
+        "Instructor": ""
+    },
+    {
+        "class": "BSEE-4B                                                                                                                                                                                                    Engr. Aqib Noor",
+        "course": "EL2015-EMS Lab",
+        "Instructor": ""
+    }
+]
